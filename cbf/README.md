@@ -17,4 +17,9 @@ cbf/
 - 470 atletas jogam em duas categorias (quase sempre Sub-17 + Sub-20); a foto
   é copiada nas duas pastas.
 - 3 atletas da CBF não têm foto (`"foto": false` no JSON).
-- Fotos 160x200 JPG. A coluna `posicao` da planilha está vazia: a CBF não divulga posição.
+- Fotos 160x200 JPG.
+- **Posição** (2.739 de 2.858 linhas; 119 sem posição): a CBF não divulga, então vem do ogol.com.br
+  (e 6 do flashscore), cruzada por nome completo + data de nascimento. Campos por categoria no JSON:
+  `posicao` (rótulo normalizado, alguns genéricos como "Zagueiro / Lateral" ou "Centroavante / Ponta"),
+  `posicao_original` (como veio da fonte), `posicao_fonte` e `posicao_confianca`.
+- `ogol_id` (2.020 atletas): id do jogador no ogol.com.br, extraído da URL da fonte.
